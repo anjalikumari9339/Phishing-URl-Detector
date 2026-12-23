@@ -1,0 +1,23 @@
+# Sample URLs for testing Phishing URL Detector (illustrative/non-harmful examples)
+
+# Legitimate official sites
+https://github.com/login
+https://www.google.com/search?q=phishing+protection
+https://www.paypal.com/signin
+https://www.sbi.co.in
+https://docs.python.org/3/library/urllib.parse.html
+
+# Suspicious / caution-needed URLs
+http://example.com/contact
+https://bit.ly/3xYzAbC
+https://secure-portal.example.xyz/account
+
+# High-risk phishing patterns
+https://paypal.com.account-verify.xyz/signin?session=84920
+https://paypa1-security.top/login/verify
+https://g00gle-alerts.click/password-reset
+http://192.168.1.45:8080/banking/login.php
+https://google.com@evil-verify.tk/account
+https://xn--pple-43d.com/verify
+https://updates.example.com/invoice.exe
+javascript:alert(document.cookie)

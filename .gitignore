@@ -1,0 +1,14 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs & temp
+*.log
+npm-debug.log*
+node_modules/
+
+# Exported scan reports
+phishing-scan-results.csv
+phishing-scan-results.json

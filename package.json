@@ -1,0 +1,25 @@
+{
+  "name": "phishing-url-detector",
+  "version": "1.0.0",
+  "description": "A zero-dependency, client-side & CLI phishing URL detector with heuristic scoring, brand/typosquatting checks, URL anatomy visualization, and bulk scanning.",
+  "main": "detector.js",
+  "bin": {
+    "phishing-url-detector": "./cli.js"
+  },
+  "scripts": {
+    "test": "node --test",
+    "scan": "node cli.js --file samples/urls.txt"
+  },
+  "keywords": [
+    "phishing",
+    "url-detector",
+    "cybersecurity",
+    "security-tool",
+    "typosquatting",
+    "homograph"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
